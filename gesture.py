@@ -42,7 +42,7 @@ from mediapipe.tasks.python import vision
 CAM_INDEX = 0  # If macOS opens your iPhone (Continuity Camera) instead of the
                # built-in webcam, try CAM_INDEX = 1, 2, etc. -- run with
                # `python3 gesture_music.py --list-cameras` to see what's available.
-GESTURE_COOLDOWN_SEC = 3.0     # min time between gesture-triggered actions
+GESTURE_COOLDOWN_SEC = 1.5    # min time between gesture-triggered actions
 SCREENSHOT_HOLD_SEC = 1.5      # shaka 手勢要連續保持幾秒才觸發
 MIN_HAND_DETECTION_CONFIDENCE = 0.6
 MIN_HAND_PRESENCE_CONFIDENCE = 0.6
